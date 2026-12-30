@@ -1,0 +1,22 @@
+BUSINESS INTELLIGENCE REPORT
+========================================
+
+Total Sales: 2,297,200.86
+Total Profit: 286,397.02
+Total Orders: 5,009
+
+CATEGORY PERFORMANCE
+Technology: Sales = 836,154.03, Profit = 145,454.95
+Office Supplies: Sales = 719,047.03, Profit = 122,490.80
+Furniture: Sales = 741,999.80, Profit = 18,451.27
+
+LOSS-MAKING SUBCATEGORIES
+Tables: Loss = 17,725.48
+Bookcases: Loss = 3,472.56
+Supplies: Loss = 1,189.10
+
+BUSINESS RECOMMENDATIONS
+1. Focus on profitable product categories.
+2. Investigate loss-making subcategories.
+3. Review pricing and discount strategies.
+4. Improve operational cost management.
