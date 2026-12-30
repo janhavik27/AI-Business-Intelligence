@@ -3,6 +3,11 @@
 ## Project Overview
 An end-to-end Business Intelligence project that analyzes retail sales data to identify business trends, evaluate profitability, and generate AI-powered business recommendations.
 
+## Power BI Dashboard
+
+![Power BI Dashboard](screenshot/Screenshot%202026-12-30%20152726.png)
+
+
 ## Technologies Used
 - Python
 - MySQL
